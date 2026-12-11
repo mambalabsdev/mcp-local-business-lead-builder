@@ -6,6 +6,8 @@
 
 An MCP server for the Mamba Labs Local Business Lead Builder actor on Apify. Give it a business category and a place, or a search such as dentist in Austin, TX. Each run reads the public Google Maps search results and returns one row per business with website, phone, address, rating, and review count.
 
+New on 2026-12-11: every row also carries `chain_count` and `is_chain`.
+
 ## What's Inside
 
 - [What it does](#what-it-does)
