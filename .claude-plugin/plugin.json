@@ -1,7 +1,7 @@
 {
   "name": "mamba-local-business-lead-builder",
   "displayName": "Local Business Lead Builder",
-  "version": "1.0.2",
+  "version": "1.0.4",
   "description": "MCP server for Local Business Lead Builder. Build local business lead lists from Google Maps: one row per business with website, phone, address, coordinates, categories, rating, review count, and hours, for any category and place. Runs on Apify. Clay-ready output.",
   "author": {
     "name": "Mamba Labs",
@@ -36,7 +36,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@mambalabsdev/mcp-local-business-lead-builder@1.0.2"
+        "@mambalabsdev/mcp-local-business-lead-builder@1.0.4"
       ],
       "env": {
         "APIFY_TOKEN": "${user_config.apify_token}"
